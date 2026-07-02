@@ -1,0 +1,6 @@
+myvenv/
+__pycache__/
+*.pyc
+.vscode/
+
+chrome_user_profile/
